@@ -102,7 +102,8 @@ generate / lint ──uses──> Language (JavaLanguage · PythonLanguage)
 ## Install
 
 ```bash
-cd /data1/auto_tutorial
+git clone https://github.com/alfa-yohannis/vs-code-based-tutorial-generator.git
+cd vs-code-based-tutorial-generator
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 # system tools: code (VS Code) and/or kate, xdotool, ffmpeg, ffprobe, paplay, xrandr
 # for Java lessons: a JDK (javac/java);  for Python lessons: python3
@@ -150,7 +151,7 @@ render and record.
     --file Loops.java --out videos/loops.mp4
 
 # Use a separate working dir (storyboard + typed files live there, not workspace/)
-./tutorial_generator.py "Java variables" --workspace /data1/auto_tutorial/loops_ws
+./tutorial_generator.py "Java variables" --workspace ~/loops_ws
 
 # Drive Kate instead of the default VS Code
 ./tutorial_generator.py "Java variables" --editor kate
@@ -221,7 +222,7 @@ render and record.
 ### Instances
 
 ```bash
-cd /data1/auto_tutorial
+cd vs-code-based-tutorial-generator
 
 # 1) Prompt -> storyboard (drafted by the local claude CLI)
 ./auto generate "Variables in Java: how to express them and what happens \

@@ -1,4 +1,4 @@
-#!/data1/auto_tutorial/.venv/bin/python
+#!/usr/bin/env python3
 """One command: prompt -> minimalist editor -> narrated 9:16 video.
 
     ./tutorial_generator.py "Create a 1 minute tutorial of Java variables"
@@ -10,8 +10,21 @@ type + highlight + run while screen-recording to an MP4. The --language flag
 (java / python) selects the entry file, run command, and prompt rules.
 """
 import argparse
+import os
+import sys
 import time
 from pathlib import Path
+
+# Re-exec inside the project-local .venv (the Install step's) so this stays a
+# runnable `./tutorial_generator.py` without activating it first — the imports
+# below need edge-tts / pyyaml, which a system python won't have. sys.prefix is
+# the venv dir when we are already inside it, so this never loops; with no venv
+# created we fall through and run on whatever python was used.
+_VENV = Path(__file__).resolve().parent / ".venv"
+if _VENV.is_dir() and Path(sys.prefix).resolve() != _VENV:
+    _PY = _VENV / "bin" / "python"
+    if _PY.exists():
+        os.execv(str(_PY), [str(_PY), str(Path(__file__).resolve()), *sys.argv[1:]])
 
 from autotutorial import generate as gen_mod
 from autotutorial import record, storyboard, subtitles, thumbnail, youtube

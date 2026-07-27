@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+# Run the package CLI inside the project venv:
+#
+#     ./auto <generate|gen|run|window|record> [flags]
+#
+# Prefers the project-local .venv (created by the Install step) so edge-tts,
+# pyyaml and python-xlib are on the path; falls back to python3 when no venv
+# has been created yet. PYTHONPATH — rather than a cd — makes `autotutorial`
+# importable from anywhere, so relative paths you pass (--out videos/x.mp4)
+# stay relative to YOUR shell's directory, not the project's.
+set -euo pipefail
+
+here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+
+py="$here/.venv/bin/python"
+if [ ! -x "$py" ]; then
+    py="$(command -v python3 || true)"
+    if [ -z "$py" ]; then
+        echo "auto: no python3 found; create the venv first:" >&2
+        echo "  python3 -m venv .venv && .venv/bin/pip install -r requirements.txt" >&2
+        exit 1
+    fi
+fi
+
+exec env PYTHONPATH="$here${PYTHONPATH:+:$PYTHONPATH}" "$py" -m autotutorial "$@"
