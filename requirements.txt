@@ -1,0 +1,3 @@
+edge-tts>=6.1
+pyyaml>=6.0
+python-xlib>=0.33   # un-maximize VS Code windows (EWMH) so they resize to 9:16

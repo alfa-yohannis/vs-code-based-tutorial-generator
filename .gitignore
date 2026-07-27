@@ -216,3 +216,21 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- auto-tutorial generated output -------------------------------------
+# Everything below is recreated on demand by a run; none of it is source.
+
+# Edge TTS clip cache, keyed by a hash of the narration line (edge_engine.py).
+audio/
+# Rendered videos + their subtitles/thumbnails (record.py, subtitles.py).
+videos/
+# Ad-hoc debug screenshots of the editor/window layout.
+shots/
+# Default working dir: the tool types the lesson files here and writes the
+# storyboard, .kateproject / .kateconfig / .vscode/settings.json into it
+# (tutorial_generator.py, kate.py, vscode.py). Compiled *.class land here too.
+workspace/
+# Isolated Kate profile (XDG_CONFIG_HOME / XDG_DATA_HOME, kate.py). Seeded by
+# copying the real Kate config, so it holds personal state — never commit.
+.kate-min/
+.kate-min-data/
