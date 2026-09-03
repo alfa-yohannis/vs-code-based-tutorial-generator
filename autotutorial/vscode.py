@@ -38,7 +38,7 @@ WORKSPACE_SETTINGS = {
     "editor.suggestOnTriggerCharacters": False,
     "editor.acceptSuggestionOnEnter": "off",
     "editor.parameterHints.enabled": False,
-    "editor.wordWrap": "off",
+    "editor.wordWrap": "on",
     "editor.detectIndentation": False,
     "editor.insertSpaces": True,
     "editor.tabSize": 2,
