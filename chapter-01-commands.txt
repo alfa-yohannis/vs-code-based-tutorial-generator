@@ -1,0 +1,47 @@
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Cara memverifikasi Python sudah terpasang: python3 --version dan pip3 --version di terminal, lalu mencoba REPL" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Cek\nInstalasi' \
+    --file cek_instalasi.py \
+    --workspace /home/alfa/a/01/cek_instalasi \
+    --out /home/alfa/a/01/cek_instalasi/cek_instalasi.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Program Python pertama: menulis print Hello World di file hello_world.py lalu menjalankannya lewat terminal dengan python3" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Hello\nWorld' \
+    --file hello_world.py \
+    --workspace /home/alfa/a/01/hello_world \
+    --out /home/alfa/a/01/hello_world/hello_world.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Perbedaan tanda kutip tunggal dan tanda kutip ganda untuk menulis string di Python: keduanya sama saja untuk teks biasa, tetapi pilihannya menentukan kapan kita perlu escape — teks yang mengandung tanda kutip ganda lebih mudah ditulis memakai kutip tunggal, dan sebaliknya" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Kutip Tunggal\n& Ganda' \
+    --file tanda_kutip.py \
+    --workspace /home/alfa/a/01/tanda_kutip \
+    --out /home/alfa/a/01/tanda_kutip/tanda_kutip.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Menerima input pengguna dengan fungsi input dan menggabungkan teks memakai operator plus: mulai dari satu input nama, lalu dikembangkan menjadi tiga input nama, program studi, dan angkatan" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Input &\nPenggabungan' \
+    --file introduction.py \
+    --workspace /home/alfa/a/01/input_dan_concat \
+    --out /home/alfa/a/01/input_dan_concat/input_dan_concat.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Memformat teks dengan f-string di Python sebagai pengganti operator plus: ubah penggabungan string menjadi f-string agar output lebih rapi, lalu terapkan pada program biodata berisi nama, usia, dan hobi" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Format\nf-string' \
+    --file introduction_with_fstring.py \
+    --workspace /home/alfa/a/01/fstring \
+    --out /home/alfa/a/01/fstring/fstring.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Escape character di Python: backslash n untuk pindah baris, backslash t untuk tabulasi, backslash kutip untuk menampilkan tanda kutip, dan backslash ganda untuk backslash asli, lalu dipakai untuk menampilkan kutipan bertanda kutip dan jadwal kuliah berkolom rapi" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Escape\nCharacter' \
+    --file escape_character.py \
+    --workspace /home/alfa/a/01/escape_character \
+    --out /home/alfa/a/01/escape_character/escape_character.mp4

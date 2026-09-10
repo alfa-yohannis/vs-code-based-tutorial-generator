@@ -1,0 +1,39 @@
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Variabel di Python: cara membuat variabel untuk menyimpan nama, usia, dan berat badan lalu mencetaknya, aturan penamaan variabel, dan contoh kesalahan penamaan seperti diawali angka, mengandung spasi, mengandung simbol, atau memakai reserved keyword" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Variabel' \
+    --file variable.py \
+    --workspace /home/alfa/a/02/variabel \
+    --out /home/alfa/a/02/variabel/variabel.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Konstanta di Python: memakai Final dari modul typing dan penamaan huruf besar sesuai PEP 8 untuk menandai nilai tetap seperti PI dan GRAVITASI, kenapa Python tidak benar-benar mencegah perubahannya, lalu dipakai untuk menghitung luas lingkaran dari jari-jari" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Konstanta\n& Final' \
+    --file constant.py \
+    --workspace /home/alfa/a/02/konstanta \
+    --out /home/alfa/a/02/konstanta/konstanta.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Tipe data dasar di Python: integer untuk bilangan bulat, float untuk bilangan desimal, string untuk teks termasuk string multibaris dengan tiga tanda kutip, dan boolean True atau False, serta memakai fungsi type untuk melihat tipe data sebuah nilai" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Tipe Data\nDasar' \
+    --file data_type.py \
+    --workspace /home/alfa/a/02/tipe_data \
+    --out /home/alfa/a/02/tipe_data/tipe_data.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Konversi tipe data di Python: memakai int, float, dan str untuk mengubah tipe data, dibuktikan dengan fungsi type sebelum dan sesudah konversi — string ke integer, string ke float, integer ke float, dan float ke integer yang memotong bagian desimalnya" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Konversi\nTipe Data' \
+    --file type_casting.py \
+    --workspace /home/alfa/a/02/konversi_tipe_data \
+    --out /home/alfa/a/02/konversi_tipe_data/konversi_tipe_data.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Praktik dan jebakan konversi tipe data di Python: input selalu bertipe string sehingga harus dikonversi sebelum dihitung, contohnya menghitung luas persegi panjang dan menebak usia dari tahun lahir, lalu kesalahan yang sering terjadi yaitu ValueError saat mengubah huruf atau string desimal langsung menjadi integer" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Praktik\nKonversi' \
+    --file latihan_konversi.py \
+    --workspace /home/alfa/a/02/praktik_konversi \
+    --out /home/alfa/a/02/praktik_konversi/praktik_konversi.mp4

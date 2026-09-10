@@ -12,6 +12,7 @@ interface, never on a specific editor. For each step the runner calls, in order:
 methods are the editor-specific work every backend must implement.
 """
 from abc import ABC, abstractmethod
+from pathlib import Path
 
 
 class EditorBackend(ABC):
@@ -26,6 +27,27 @@ class EditorBackend(ABC):
         if name and name != self.current_file:
             self.open_file(name)
             self.current_file = name
+
+    def _blank_file(self, path):
+        """Truncate `path` to empty. Overridden where the editor needs extra
+        cleanup alongside it (Kate's swap file)."""
+        path.write_text("")
+
+    def _ensure_file(self, name):
+        """Resolve `name` inside the project dir and make sure it exists on disk,
+        returning its path. `name` may be NESTED (e.g. "utils/string_utils.py") —
+        the parent folders are created, which is what lets a lesson build a
+        package. Blanked on first use this lesson so a stale file from a prior run
+        can't be appended to; a later re-open keeps what's there."""
+        base = getattr(self, "project_dir", None)
+        path = (base / name) if base else Path(name)
+        path.parent.mkdir(parents=True, exist_ok=True)
+        if name not in self._docs:               # first use this lesson -> clean it
+            self._blank_file(path)
+            self._docs[name] = ""
+        elif not path.exists():
+            self._blank_file(path)
+        return path
 
     @abstractmethod
     def open_file(self, name):

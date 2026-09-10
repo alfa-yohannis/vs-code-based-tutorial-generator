@@ -118,16 +118,13 @@ class VSCodeBackend(EditorBackend):
         inside the project dir. The FIRST time a lesson opens a file it's reset to
         empty (a stale same-name file from a prior run can't be appended to);
         re-opening it later keeps its content."""
-        path = self.project_dir / name if self.project_dir else Path(name)
-        if name not in self._docs:               # first use this lesson -> clean it
-            path.write_text("")
-            self._docs[name] = ""
-        elif not path.exists():
-            path.write_text("")
+        self._ensure_file(name)                  # creates parent dirs when nested
         self._focus_editor()
         xdo.key("ctrl+p"); time.sleep(0.5)       # Quick Open
         xdo.key("ctrl+a"); time.sleep(0.1)       # clear any prefilled query
         xdo.type_str(name); time.sleep(0.5)      # match by file name
+        if "/" in name:                          # nested: give the file watcher a
+            time.sleep(0.5)                      # beat to index the new path
         xdo.key("Return"); time.sleep(0.6)
 
     # ---- lifecycle ---------------------------------------------------------

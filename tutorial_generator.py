@@ -127,7 +127,11 @@ def main():
 
     # 2) launch the editor ON THE FIRST FILE the lesson uses, so its file-open
     # UI never appears (the in-lesson `open` step becomes a no-op).
-    launch_name = steps[0].file if (steps and steps[0].file) else args.file
+    # Only a file at the workspace ROOT may be the launch target: launching on a
+    # nested path (e.g. "utils/string_utils.py") would make VS Code's workspace
+    # root that subfolder instead of the lesson directory.
+    first = steps[0].file if steps else ""
+    launch_name = first if (first and "/" not in first) else args.file
     Backend = BACKENDS[args.editor]
     print(f"[2/4] launching {args.editor} on {launch_name} (9:16)...")
     backend = Backend.launch(PROJ / launch_name)

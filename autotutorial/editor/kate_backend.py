@@ -56,6 +56,10 @@ class KateBackend(EditorBackend):
                    primary_file=file_path.name)
 
     # ---- file switching (multi-class lessons) ------------------------------
+    def _blank_file(self, path):
+        """Kate also needs its swap file gone, or reopening pops a recover prompt."""
+        self._reset_file(path)
+
     @staticmethod
     def _reset_file(path):
         """Start a lesson file from a clean slate: truncate any stale content from
@@ -74,12 +78,7 @@ class KateBackend(EditorBackend):
         inside the project dir; an absolute path is used as-is. The FIRST time a
         lesson opens a file it's reset to empty (so a stale same-name file from a
         prior run can't be appended to); re-opening it later keeps its content."""
-        path = self.project_dir / name if self.project_dir else Path(name)
-        if name not in self._docs:              # first use this lesson -> clean it
-            self._reset_file(path)
-            self._docs[name] = ""
-        elif not path.exists():
-            path.write_text("")
+        path = self._ensure_file(name)          # creates parent dirs when nested
         self._focus_editor()
         xdo.key("ctrl+o"); time.sleep(0.8)       # Open File dialog
         self._fit_dialog_into_frame()            # so it's not clipped in the video

@@ -1,0 +1,63 @@
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Operator aritmatika di Python: penjumlahan, pengurangan, perkalian, pembagian, pembagian bulat dengan garis miring ganda, modulus untuk sisa hasil bagi, dan perpangkatan dengan bintang ganda, dicetak satu per satu dari dua variabel a dan b" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Operator\nAritmatika' \
+    --file arithmetic_operator.py \
+    --workspace /home/alfa/a/03/operator_aritmatika \
+    --out /home/alfa/a/03/operator_aritmatika/operator_aritmatika.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Operator assignment di Python: tanda sama dengan untuk memberi nilai, lalu augmented assignment yang menggabungkan operasi aritmatika dengan assignment yaitu tambah sama dengan, kurang sama dengan, kali sama dengan, bagi sama dengan, dan pangkat sama dengan" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Operator\nAssignment' \
+    --file assignment_operator.py \
+    --workspace /home/alfa/a/03/operator_assignment \
+    --out /home/alfa/a/03/operator_assignment/operator_assignment.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Operator perbandingan di Python: sama dengan, tidak sama dengan, lebih besar, lebih kecil, lebih besar atau sama dengan, dan lebih kecil atau sama dengan — hasilnya selalu boleh True atau False" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Operator\nPerbandingan' \
+    --file comparison_operator.py \
+    --workspace /home/alfa/a/03/operator_perbandingan \
+    --out /home/alfa/a/03/operator_perbandingan/operator_perbandingan.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Operator logika di Python: and bernilai True jika kedua kondisi benar, or bernilai True jika salah satu benar, dan not membalikkan nilai boolean, dibuktikan dengan dua variabel bertipe boolean" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Operator\nLogika' \
+    --file logical_operator.py \
+    --workspace /home/alfa/a/03/operator_logika \
+    --out /home/alfa/a/03/operator_logika/operator_logika.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Operator membership di Python: in untuk memeriksa apakah sebuah karakter atau substring ada di dalam string, dan not in untuk kebalikannya, termasuk kenapa pencarian ini membedakan huruf besar dan huruf kecil" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Operator\nMembership' \
+    --file membership_operator.py \
+    --workspace /home/alfa/a/03/operator_membership \
+    --out /home/alfa/a/03/operator_membership/operator_membership.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Pengkondisian if dan if-else di Python: menjalankan blok kode hanya jika kondisi bernilai benar, lalu menambah blok else sebagai alternatif jika kondisi tidak terpenuhi, dengan contoh menentukan lulus atau tidak lulus dari sebuah nilai" \
+    --language python --seconds 60 --voice ardi \
+    --title 'If &\nIf-Else' \
+    --file if_else_statement.py \
+    --workspace /home/alfa/a/03/if_dan_if_else \
+    --out /home/alfa/a/03/if_dan_if_else/if_dan_if_else.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Pengkondisian if-elif-else di Python untuk memeriksa beberapa kondisi sekaligus, contohnya menentukan nilai huruf A, B, C, atau D, lalu nested if yaitu if di dalam if untuk kondisi yang bersarang" \
+    --language python --seconds 60 --voice ardi \
+    --title 'If-Elif-Else\n& Nested If' \
+    --file if_elif_else_statement.py \
+    --workspace /home/alfa/a/03/if_elif_else \
+    --out /home/alfa/a/03/if_elif_else/if_elif_else.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Match-case di Python sejak versi 3.10 sebagai pengganti switch-case untuk mencocokkan sebuah nilai terhadap beberapa pola dengan case underscore sebagai default, lalu operator ternary sebagai bentuk singkat if-else dalam satu baris" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Match\n& Ternary' \
+    --file match_statement.py \
+    --workspace /home/alfa/a/03/match_dan_ternary \
+    --out /home/alfa/a/03/match_dan_ternary/match_dan_ternary.mp4

@@ -7,6 +7,7 @@ re-serialize it to clean, editable block-scalar YAML for saving/review.
 import json
 import re
 import subprocess
+import time
 from pathlib import Path
 from string import Template
 
@@ -133,16 +134,39 @@ def build_prompt(topic, language, seconds=60, filename=None, runcmd=None,
 DEFAULT_EFFORT = "xhigh"
 
 
-def run_claude(prompt, model=None, timeout=300, effort=DEFAULT_EFFORT):
+# The CLI prints transient server-side failures to STDOUT as "API Error: 529
+# Overloaded" (and friends) and exits 1. Those are worth retrying — one 529 used
+# to abort a whole run, sometimes after the storyboard had already been drafted.
+# Matched against stdout only: stderr can carry unrelated settings warnings.
+CLAUDE_RETRIES = 4
+_TRANSIENT = re.compile(r"API Error:\s*(?:429|5\d\d)|overloaded|rate limit", re.I)
+
+
+def run_claude(prompt, model=None, timeout=300, effort=DEFAULT_EFFORT,
+               tries=CLAUDE_RETRIES):
     cmd = ["claude", "-p", prompt, "--output-format", "text"]
     if model:
         cmd += ["--model", model]
     if effort:
         cmd += ["--effort", effort]
-    out = subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
-    if out.returncode != 0:
-        raise RuntimeError(f"claude CLI failed: {out.stderr.strip() or out.stdout.strip()}")
-    return out.stdout
+    for i in range(tries):
+        out = subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+        if out.returncode == 0:
+            return out.stdout
+        transient = bool(_TRANSIENT.search(out.stdout))
+        if not transient or i == tries - 1:
+            break
+        wait = 10 * (i + 1)                   # 10s, 20s, 30s
+        print(f"  claude retry {i + 1}/{tries} "
+              f"({out.stdout.strip().splitlines()[0][:60]}) in {wait}s ...",
+              flush=True)
+        time.sleep(wait)
+    # Report BOTH streams and the exit code. stderr often carries only non-fatal
+    # settings warnings, which used to mask the real reason sitting in stdout.
+    raise RuntimeError(
+        f"claude CLI failed (exit {out.returncode})\n"
+        f"--- stdout ---\n{out.stdout.strip()}\n"
+        f"--- stderr ---\n{out.stderr.strip()}")
 
 
 def extract_block(text):

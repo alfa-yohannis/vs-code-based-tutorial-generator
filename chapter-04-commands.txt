@@ -1,0 +1,63 @@
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Membuat fungsi di Python dengan kata kunci def: mulai dari fungsi sederhana tanpa parameter yang hanya mencetak sapaan lalu dipanggil, kemudian dikembangkan menjadi fungsi berparameter sehingga nilainya bisa disisipkan saat pemanggilan" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Membuat\nFungsi' \
+    --file basic_function.py \
+    --workspace /home/alfa/a/04/membuat_fungsi \
+    --out /home/alfa/a/04/membuat_fungsi/membuat_fungsi.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Nilai kembalian fungsi di Python dengan kata kunci return: fungsi yang mengembalikan satu nilai hasil penjumlahan lalu disimpan ke variabel, kemudian fungsi yang mengembalikan lebih dari satu nilai sekaligus dan dibongkar ke dua variabel" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Return\nValue' \
+    --file function_with_return.py \
+    --workspace /home/alfa/a/04/return_value \
+    --out /home/alfa/a/04/return_value/return_value.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Cara mengisi argumen fungsi di Python: parameter dengan nilai default yang dipakai kalau argumen tidak diberikan, lalu perbedaan positional argument yang harus urut dengan keyword argument yang menyebut nama parameternya secara eksplisit" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Default &\nKeyword Arg' \
+    --file function_with_arguments.py \
+    --workspace /home/alfa/a/04/argumen_fungsi \
+    --out /home/alfa/a/04/argumen_fungsi/argumen_fungsi.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Fungsi dengan jumlah argumen tidak tentu di Python memakai bintang args: parameter berbintang menampung semua argumen sebagai tuple sehingga fungsi bisa dipanggil dengan berapa pun jumlah angka, lalu dijumlahkan dengan fungsi sum" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Argumen\nVariabel' \
+    --file function_with_variable_arguments.py \
+    --workspace /home/alfa/a/04/argumen_variabel \
+    --out /home/alfa/a/04/argumen_variabel/argumen_variabel.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Fungsi rekursif di Python yaitu fungsi yang memanggil dirinya sendiri, dengan contoh menghitung faktorial: kondisi dasar ketika n sama dengan nol atau satu mengembalikan satu, dan pemanggilan berulang n dikali faktorial n minus satu" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Fungsi\nRekursif' \
+    --file recursive_function.py \
+    --workspace /home/alfa/a/04/fungsi_rekursif \
+    --out /home/alfa/a/04/fungsi_rekursif/fungsi_rekursif.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Membuat dan memakai modul sendiri di Python: buat file math_operations.py berisi fungsi add, subtract, multiply, dan divide, lalu di file calculator.py panggil fungsi-fungsi itu dengan import math_operations, termasuk memakai alias import math_operations as mo agar lebih ringkas" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Membuat\nModul' \
+    --file calculator.py \
+    --workspace /home/alfa/a/04/membuat_modul \
+    --out /home/alfa/a/04/membuat_modul/membuat_modul.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Menaruh modul di dalam folder di Python: buat folder utils berisi string_utils.py dengan fungsi to_upper dan to_lower, lalu impor dari main.py memakai from utils import string_utils, dan tambahkan file __init__.py agar folder dikenali sebagai package" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Modul dalam\nFolder' \
+    --file main.py \
+    --workspace /home/alfa/a/04/modul_folder \
+    --out /home/alfa/a/04/modul_folder/modul_folder.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Modul bawaan Python yang bisa langsung dipakai tanpa instalasi: math untuk akar dan konstanta pi, random untuk angka acak, dan datetime untuk tanggal hari ini, termasuk cara mengimpor hanya fungsi tertentu dengan from math import sqrt, pi" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Modul\nBawaan' \
+    --file math_module.py \
+    --workspace /home/alfa/a/04/modul_bawaan \
+    --out /home/alfa/a/04/modul_bawaan/modul_bawaan.mp4
