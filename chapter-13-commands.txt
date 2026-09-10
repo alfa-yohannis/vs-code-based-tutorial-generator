@@ -1,0 +1,23 @@
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Logic error di Python yaitu program yang berjalan tanpa pesan error tetapi hasilnya salah, contohnya perhitungan rata-rata yang keliru, lalu menemukannya dengan print debugging untuk melihat nilai variabel di setiap langkah" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Logic Error\n& Print Debug' \
+    --file logic_error.py \
+    --workspace /home/alfa/a/13/logic_error_print \
+    --out /home/alfa/a/13/logic_error_print/logic_error_print.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Membaca traceback dan pesan error di Python: memahami urutan pemanggilan fungsi dari atas ke bawah, menemukan nomor baris penyebab, dan membedakan ValueError dari TypeError lewat pesan error-nya" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Membaca\nTraceback' \
+    --file traceback_reading.py \
+    --workspace /home/alfa/a/13/traceback \
+    --out /home/alfa/a/13/traceback/traceback.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Debugger bawaan Python pdb: memasang breakpoint dengan fungsi breakpoint, lalu di terminal memakai perintah n untuk baris berikutnya, p untuk mencetak nilai variabel, dan c untuk melanjutkan, sampai kesalahan logika ditemukan" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Debugger\npdb' \
+    --file pdb_debugger.py \
+    --workspace /home/alfa/a/13/pdb \
+    --out /home/alfa/a/13/pdb/pdb.mp4

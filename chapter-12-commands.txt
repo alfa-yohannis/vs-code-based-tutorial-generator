@@ -1,0 +1,47 @@
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Menampilkan gambar di Tkinter: tombol yang membuka file dialog askopenfilename untuk memilih file PNG, lalu gambar dimuat dengan PhotoImage dan ditampilkan di Label, termasuk kenapa referensi gambar harus disimpan agar tidak hilang" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Tampilkan\nGambar' \
+    --file image_dialog.py \
+    --workspace /home/alfa/a/12/gambar_dialog \
+    --out /home/alfa/a/12/gambar_dialog/gambar_dialog.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Menu bar di Tkinter dengan tk.Menu dan add_cascade, item menu yang menjalankan method saat dipilih, lalu memakainya untuk berpindah antar form di dalam satu aplikasi" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Menu &\nNavigasi Form' \
+    --file menu_navigation.py \
+    --workspace /home/alfa/a/12/menu_navigasi \
+    --out /home/alfa/a/12/menu_navigasi/menu_navigasi.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Membuat tabel data di Tkinter dengan ttk.Treeview: mendefinisikan kolom dan judulnya, mengisi baris data, menambahkan scrollbar, dan membaca baris yang sedang dipilih pengguna" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Tabel\nTreeview' \
+    --file treeview_table.py \
+    --workspace /home/alfa/a/12/tabel_treeview \
+    --out /home/alfa/a/12/tabel_treeview/tabel_treeview.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Menggambar di Canvas Tkinter: membuat persegi dengan create_rectangle, segitiga dengan create_polygon dari tiga titik koordinat, dan menampilkan gambar PNG dengan create_image" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Canvas &\nBentuk' \
+    --file canvas_shapes.py \
+    --workspace /home/alfa/a/12/canvas_bentuk \
+    --out /home/alfa/a/12/canvas_bentuk/canvas_bentuk.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Animasi sederhana di Canvas Tkinter: bola yang bergerak dan memantul di tepi jendela, memakai method after untuk mengulang gambar sekitar 60 kali per detik dan delta time agar gerakannya halus" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Animasi\nCanvas' \
+    --file animation.py \
+    --workspace /home/alfa/a/12/animasi \
+    --out /home/alfa/a/12/animasi/animasi.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Mengontrol objek segitiga di Canvas Tkinter dengan keyboard: menangkap tombol panah dengan bind, mengatur kecepatan gerak, dan memakai loop animasi dengan delta time agar pergerakannya halus" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Kontrol\nKeyboard' \
+    --file keyboard_control.py \
+    --workspace /home/alfa/a/12/kontrol_keyboard \
+    --out /home/alfa/a/12/kontrol_keyboard/kontrol_keyboard.mp4

@@ -1,0 +1,39 @@
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Membuat aplikasi GUI pertama dengan Tkinter di Python: membuat window utama dengan tk.Tk, memberi judul dan ukuran jendela, menambahkan Label berisi teks, lalu menjalankan mainloop" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Tkinter\nWindow & Label' \
+    --file window_label.py \
+    --workspace /home/alfa/a/11/window_label \
+    --out /home/alfa/a/11/window_label/window_label.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Button di Tkinter: membuat tombol dengan tk.Button dan menghubungkannya ke sebuah fungsi lewat parameter command, sehingga teks Label berubah setiap kali tombol diklik" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Tkinter\nButton' \
+    --file button.py \
+    --workspace /home/alfa/a/11/button \
+    --out /home/alfa/a/11/button/button.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Entry di Tkinter untuk menerima input teks dari pengguna: membaca isinya dengan method get saat tombol diklik, lalu menampilkan sapaan berisi nama tersebut di sebuah Label" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Tkinter\nEntry' \
+    --file entry.py \
+    --workspace /home/alfa/a/11/entry \
+    --out /home/alfa/a/11/entry/entry.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Sistem layout Tkinter: pack yang menyusun widget berurutan dari atas ke bawah atau berdampingan, lalu grid yang menyusun widget dalam baris dan kolom seperti tabel untuk membuat form label dan entry yang rapi" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Layout\npack & grid' \
+    --file layout_pack_grid.py \
+    --workspace /home/alfa/a/11/pack_grid \
+    --out /home/alfa/a/11/pack_grid/pack_grid.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Layout place di Tkinter yang menempatkan widget pada koordinat x dan y yang tepat, lalu Frame sebagai wadah untuk mengelompokkan widget sehingga layout pack dan grid bisa dikombinasikan dalam satu jendela" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Layout\nplace & Frame' \
+    --file layout_place_frame.py \
+    --workspace /home/alfa/a/11/place_frame \
+    --out /home/alfa/a/11/place_frame/place_frame.mp4

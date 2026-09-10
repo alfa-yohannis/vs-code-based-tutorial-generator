@@ -1,0 +1,39 @@
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Unit test dasar di Python dengan modul unittest: buat file math_utils.py berisi fungsi add, lalu file test_math_utils.py berisi kelas turunan unittest.TestCase dengan metode test yang memakai assertEqual, dan jalankan testnya untuk melihat hasil OK" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Unit Test\nDasar' \
+    --file test_math_utils.py \
+    --workspace /home/alfa/a/10/unittest_dasar \
+    --out /home/alfa/a/10/unittest_dasar/unittest_dasar.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Menguji method di dalam kelas dengan unittest: kelas Calculator dengan method add dan divide, lalu kelas test yang memakai setUp untuk membuat objek Calculator baru sebelum setiap test dan tearDown untuk membersihkannya" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Test Method\nKelas' \
+    --file test_calculator.py \
+    --workspace /home/alfa/a/10/test_kelas \
+    --out /home/alfa/a/10/test_kelas/test_kelas.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Assertion dasar di unittest Python: assertEqual, assertTrue, assertFalse, dan assertIn untuk memeriksa hasil, assertRaises untuk memastikan pembagian dengan nol memicu ZeroDivisionError, serta subTest untuk menguji banyak kasus is_even sekaligus" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Assertion\nunittest' \
+    --file test_assertions.py \
+    --workspace /home/alfa/a/10/assertion \
+    --out /home/alfa/a/10/assertion/assertion.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Menjalankan unit test lewat terminal dengan python3 -m unittest, termasuk mode verbose dan discovery untuk semua file test, lalu cara membaca hasilnya: bedanya FAIL karena assertion salah dan ERROR karena exception, beserta traceback-nya" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Jalankan Test\n& Traceback' \
+    --file test_math_utils.py \
+    --workspace /home/alfa/a/10/cli_traceback \
+    --out /home/alfa/a/10/cli_traceback/cli_traceback.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Merawat unit test saat kode berkembang: menambah fungsi subtract baru ke math_utils.py, menulis test untuknya, lalu menjalankan ulang semua test untuk memastikan fungsi lama tidak rusak atau tidak terjadi regresi" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Refactoring\n& Regresi' \
+    --file test_math_utils.py \
+    --workspace /home/alfa/a/10/refactoring \
+    --out /home/alfa/a/10/refactoring/refactoring.mp4

@@ -1,0 +1,47 @@
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "List di Python sebagai struktur data berurutan yang bisa diubah: membuat daftar buah, membaca elemen lewat indeks, mengubah elemen, menambah dengan append, menghapus dengan remove, lalu menghitung total penjualan harian dari sebuah list dengan perulangan" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Struktur Data\nList' \
+    --file list_data.py \
+    --workspace /home/alfa/a/06/list \
+    --out /home/alfa/a/06/list/list.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Tuple di Python sebagai struktur data berurutan yang tidak bisa diubah: menyimpan koordinat lokasi, membaca elemennya lewat indeks, menunjukkan error saat mencoba mengubahnya, dan membuat tuple baru sebagai gantinya" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Struktur Data\nTuple' \
+    --file tuple_data.py \
+    --workspace /home/alfa/a/06/tuple \
+    --out /home/alfa/a/06/tuple/tuple.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Dictionary di Python yang menyimpan data berpasangan key dan value: membuat data pelanggan, membaca nilai berdasarkan key, menambah dan mengubah data, lalu menampilkan semua pasangan key dan value dengan perulangan items" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Struktur Data\nDictionary' \
+    --file dictionary_data.py \
+    --workspace /home/alfa/a/06/dictionary \
+    --out /home/alfa/a/06/dictionary/dictionary.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Set di Python yang hanya menyimpan elemen unik: duplikat otomatis hilang, contohnya daftar produk yang berulang, lalu operasi gabungan dan irisan antara dua set angka" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Struktur Data\nSet' \
+    --file set_data.py \
+    --workspace /home/alfa/a/06/set \
+    --out /home/alfa/a/06/set/set.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Struktur data bertingkat di Python berupa list yang berisi dictionary data mahasiswa, lalu diolah dengan perulangan dan kondisi untuk menampilkan hanya mahasiswa yang nilainya memenuhi syarat" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Data\nBersarang' \
+    --file nested_data.py \
+    --workspace /home/alfa/a/06/data_bersarang \
+    --out /home/alfa/a/06/data_bersarang/data_bersarang.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Perkalian dua matriks di Python memakai list di dalam list: menyiapkan matriks hasil berisi nol, lalu tiga perulangan bersarang untuk baris, kolom, dan penjumlahan hasil kali, kemudian mencetak hasilnya baris per baris" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Perkalian\nMatriks' \
+    --file matrix_multiplication.py \
+    --workspace /home/alfa/a/06/perkalian_matriks \
+    --out /home/alfa/a/06/perkalian_matriks/perkalian_matriks.mp4

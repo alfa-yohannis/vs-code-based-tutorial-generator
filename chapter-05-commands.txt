@@ -1,0 +1,39 @@
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Perulangan for di Python dengan fungsi range: range dengan satu argumen yang dimulai dari nol, range dengan start dan stop, serta range dengan step untuk melompati angka, sambil mencetak setiap iterasinya" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Perulangan\nFor & Range' \
+    --file for_with_range.py \
+    --workspace /home/alfa/a/05/for_range \
+    --out /home/alfa/a/05/for_range/for_range.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Perulangan for untuk mengambil setiap elemen list secara bergantian, contohnya daftar buah, lalu mengambil setiap huruf dari sebuah string dan mencetaknya dalam satu baris dengan parameter end" \
+    --language python --seconds 60 --voice ardi \
+    --title 'For pada\nList & String' \
+    --file list_and_string_iteration.py \
+    --workspace /home/alfa/a/05/for_list_string \
+    --out /home/alfa/a/05/for_list_string/for_list_string.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Perulangan while di Python yang terus berjalan selama kondisinya True: menghitung dari satu sampai lima dengan variabel yang terus bertambah agar perulangan berhenti, lalu while True yang dihentikan dengan break ketika sebuah syarat terpenuhi" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Perulangan\nWhile' \
+    --file while_loop.py \
+    --workspace /home/alfa/a/05/while_loop \
+    --out /home/alfa/a/05/while_loop/while_loop.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Mengontrol alur perulangan dengan break untuk menghentikan perulangan saat angka yang dicari ditemukan, dan continue untuk melewati angka genap sehingga hanya angka ganjil yang dicetak" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Break &\nContinue' \
+    --file break_continue.py \
+    --workspace /home/alfa/a/05/break_continue \
+    --out /home/alfa/a/05/break_continue/break_continue.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Perulangan bersarang atau nested loop di Python: perulangan luar untuk baris dan perulangan dalam untuk kolom, dipakai untuk mencetak tabel perkalian tiga kali tiga yang rapi dengan tabulasi" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Perulangan\nBersarang' \
+    --file nested_loop.py \
+    --workspace /home/alfa/a/05/nested_loop \
+    --out /home/alfa/a/05/nested_loop/nested_loop.mp4

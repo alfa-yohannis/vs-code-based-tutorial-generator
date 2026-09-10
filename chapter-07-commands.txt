@@ -1,0 +1,39 @@
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Membaca dan menulis file teks di Python dengan fungsi open: mode w untuk menulis, mode a untuk menambah baris, dan mode r untuk membaca isinya, memakai with agar file tertutup otomatis" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Baca & Tulis\nFile Teks' \
+    --file text_file.py \
+    --workspace /home/alfa/a/07/file_teks \
+    --out /home/alfa/a/07/file_teks/file_teks.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Menyaring dan menghitung data dari file log di Python: buat file log_aktivitas.txt berisi beberapa baris aktivitas, lalu baca baris demi baris untuk menampilkan hanya baris yang mengandung kata Python dan menghitung berapa kali kata error muncul" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Saring &\nHitung Data' \
+    --file log_filter.py \
+    --workspace /home/alfa/a/07/saring_hitung \
+    --out /home/alfa/a/07/saring_hitung/saring_hitung.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Menulis dan membaca file CSV di Python dengan modul csv: menulis data nilai mahasiswa ke nilai_mahasiswa.csv memakai DictWriter lengkap dengan header, lalu membacanya kembali dengan DictReader sehingga setiap kolom bisa diakses berdasarkan namanya" \
+    --language python --seconds 60 --voice ardi \
+    --title 'File\nCSV' \
+    --file csv_file.py \
+    --workspace /home/alfa/a/07/file_csv \
+    --out /home/alfa/a/07/file_csv/file_csv.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Agregasi data dari file CSV di Python: membaca nilai mahasiswa dari file CSV, menghitung jumlah dan rata-rata nilainya, lalu menyimpan ringkasan hasilnya ke file laporan.txt dan menampilkan isi laporan tersebut" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Agregasi &\nLaporan' \
+    --file report.py \
+    --workspace /home/alfa/a/07/agregasi_laporan \
+    --out /home/alfa/a/07/agregasi_laporan/agregasi_laporan.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Menangani error saat membuka file di Python: membuka file yang tidak ada memicu FileNotFoundError, lalu ditangani dengan try except agar program tidak berhenti mendadak dan menampilkan pesan yang jelas, dengan with open sebagai praktik terbaik" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Error Saat\nBaca File' \
+    --file file_error.py \
+    --workspace /home/alfa/a/07/error_file \
+    --out /home/alfa/a/07/error_file/error_file.mp4

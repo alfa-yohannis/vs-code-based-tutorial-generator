@@ -1,0 +1,23 @@
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Program yang hasilnya sama bisa berbeda kecepatannya: bandingkan fungsi pencarian angka yang memakai perulangan tidak perlu dengan versi yang langsung berhenti saat angka ditemukan, begitu juga fungsi menghitung bilangan genap" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Algoritma\nEfisien' \
+    --file efficiency.py \
+    --workspace /home/alfa/a/14/algoritma_efisien \
+    --out /home/alfa/a/14/algoritma_efisien/algoritma_efisien.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Mengukur waktu eksekusi program di Python: memakai time.time sebelum dan sesudah fungsi dijalankan, lalu timeit untuk pengukuran yang lebih akurat karena mengulang kode berkali-kali, dan cara membaca hasilnya" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Ukur Waktu\nEksekusi' \
+    --file measure_time.py \
+    --workspace /home/alfa/a/14/ukur_waktu \
+    --out /home/alfa/a/14/ukur_waktu/ukur_waktu.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Mengukur penggunaan memori di Python dengan modul tracemalloc: membandingkan fungsi yang membuat banyak salinan data dengan fungsi yang cukup membuat satu salinan, memakai snapshot untuk melihat puncak alokasi memorinya" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Ukur\nMemori' \
+    --file measure_memory.py \
+    --workspace /home/alfa/a/14/ukur_memori \
+    --out /home/alfa/a/14/ukur_memori/ukur_memori.mp4

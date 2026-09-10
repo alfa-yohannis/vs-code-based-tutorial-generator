@@ -1,0 +1,47 @@
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Kelas dan objek di Python: kelas sebagai cetak biru dengan konstruktor __init__ dan parameter self, lalu membuat beberapa objek Mahasiswa dengan data berbeda dari kelas yang sama dan mencetak atributnya" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Kelas &\nObjek' \
+    --file class_object.py \
+    --workspace /home/alfa/a/08/kelas_objek \
+    --out /home/alfa/a/08/kelas_objek/kelas_objek.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Perbedaan atribut instans dan atribut kelas di Python: atribut instans milik tiap objek, sedangkan atribut kelas dimiliki bersama semua objek, lalu tunjukkan apa yang terjadi saat atribut kelas diubah lewat nama kelasnya" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Atribut Instans\n& Kelas' \
+    --file class_attribute.py \
+    --workspace /home/alfa/a/08/atribut_kelas \
+    --out /home/alfa/a/08/atribut_kelas/atribut_kelas.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Metode di dalam kelas Python dan peran parameter self untuk mengakses atribut objeknya sendiri, termasuk metode yang mengubah keadaan objek, misalnya mobil yang kecepatannya bertambah setiap kali metodenya dipanggil" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Metode\n& self' \
+    --file method_self.py \
+    --workspace /home/alfa/a/08/metode_self \
+    --out /home/alfa/a/08/metode_self/metode_self.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Pewarisan atau inheritance di Python: kelas induk Hewan dengan atribut dan metode umum, lalu kelas turunan Kucing dan Anjing yang mewarisinya tanpa menulis ulang kode, serta contoh hierarki bertingkat" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Pewarisan\n(Inheritance)' \
+    --file inheritance.py \
+    --workspace /home/alfa/a/08/pewarisan \
+    --out /home/alfa/a/08/pewarisan/pewarisan.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Menggunakan super di Python untuk memanggil konstruktor kelas induk dari kelas turunan, sehingga atribut induk tidak perlu diinisialisasi ulang, contohnya kelas Kendaraan, Mobil, dan MobilBalap dalam pewarisan bertingkat" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Fungsi\nsuper()' \
+    --file super_function.py \
+    --workspace /home/alfa/a/08/super \
+    --out /home/alfa/a/08/super/super.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Polimorfisme di Python: metode yang sama dengan perilaku berbeda lewat overriding pada kelas turunan, lalu duck typing di mana objek Burung dan Pesawat yang tidak saling mewarisi tetap bisa dipanggil dengan metode terbang yang sama dalam satu perulangan" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Polimorfisme' \
+    --file polymorphism.py \
+    --workspace /home/alfa/a/08/polimorfisme \
+    --out /home/alfa/a/08/polimorfisme/polimorfisme.mp4

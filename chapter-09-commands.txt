@@ -1,0 +1,39 @@
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Dua jenis kesalahan di Python: syntax error yang terdeteksi sebelum program berjalan, contohnya tanda kurung yang tidak ditutup, dan runtime error atau exception yang baru muncul saat program dijalankan, contohnya pembagian dengan nol" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Syntax vs\nRuntime Error' \
+    --file error_types.py \
+    --workspace /home/alfa/a/09/syntax_runtime \
+    --out /home/alfa/a/09/syntax_runtime/syntax_runtime.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Menangani exception dengan try except di Python agar program tidak berhenti mendadak: menangkap ZeroDivisionError dari pembagian dengan nol dan ValueError dari konversi teks huruf menjadi angka, menampilkan pesan error kustom, dan menangkap semua jenis kesalahan dengan Exception" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Try\nExcept' \
+    --file try_except.py \
+    --workspace /home/alfa/a/09/try_except \
+    --out /home/alfa/a/09/try_except/try_except.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Menangani beberapa jenis exception di Python: beberapa blok except terpisah untuk ZeroDivisionError dan ValueError, menggabungkannya dalam satu except dengan tuple, dan memakai as untuk mendapatkan objek exception beserta pesannya" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Beberapa\nException' \
+    --file multiple_exceptions.py \
+    --workspace /home/alfa/a/09/multi_exception \
+    --out /home/alfa/a/09/multi_exception/multi_exception.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Blok else dan finally pada try except di Python: else berjalan hanya jika tidak ada exception, sedangkan finally selalu dijalankan untuk membersihkan sumber daya, dibuktikan dengan menjalankan versi yang berhasil dan versi yang gagal" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Else &\nFinally' \
+    --file else_finally.py \
+    --workspace /home/alfa/a/09/else_finally \
+    --out /home/alfa/a/09/else_finally/else_finally.mp4
+
+/home/alfa/projects/vs-code-based-tutorial-generator/tutorial_generator.py \
+    "Membuat exception sendiri di Python dengan kelas turunan Exception, misalnya NilaiTidakValidError yang menyimpan nilai dan pesannya lewat konstruktor, lalu memakai raise untuk validasi nilai di luar rentang nol sampai seratus dan menangkapnya dengan except" \
+    --language python --seconds 60 --voice ardi \
+    --title 'Custom\nException' \
+    --file custom_exception.py \
+    --workspace /home/alfa/a/09/custom_exception \
+    --out /home/alfa/a/09/custom_exception/custom_exception.mp4
